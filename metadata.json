@@ -1,0 +1,6 @@
+{
+  "name": "AVA Control",
+  "description": "Plataforma profissional de gestão e apontamento de obras para AVA Construções com PostgreSQL, Diário de Obra, controle de equipes, produção, materiais, calculadoras técnicas, IA e modo offline PWA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
